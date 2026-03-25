@@ -16,4 +16,4 @@
 
 ## History
 
-<!-- Keep this updated. Earliest to latest -->
+- **2026-03-24** — Initial Next.js 16 and Tailwind CSS v4 setup scaffolded and pushed to remote
